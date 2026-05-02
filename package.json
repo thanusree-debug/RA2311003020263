@@ -1,0 +1,15 @@
+{
+  "name": "notification-evaluator",
+  "version": "1.0.0",
+  "description": "Evaluation service notification processor with logging middleware and Express API.",
+  "type": "module",
+  "main": "stage2/server.js",
+  "scripts": {
+    "stage1": "node stage1/index.js",
+    "start": "node stage2/server.js",
+    "frontend": "npm --prefix stage2 run dev"
+  },
+  "dependencies": {
+    "express": "^4.18.4"
+  }
+}
